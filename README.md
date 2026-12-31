@@ -29,26 +29,6 @@
 
 <br /><br /><br />
 
-<h3 align="center">Technologies</h3>
-
-<br />
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Cisco_IOS-0d1117?style=flat-square&logo=cisco&logoColor=00D4FF" alt="Cisco IOS" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=00D4FF" alt="Python" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=00D4FF" alt="Linux" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/TCP%2FIP-0d1117?style=flat-square&logo=wireshark&logoColor=00D4FF" alt="TCP/IP" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=00D4FF" alt="Git" />
-
-</div>
-
-<br /><br /><br />
-
 <h3 align="center">Projets principaux</h3>
 
 <br />
@@ -100,3 +80,4 @@
 </div>
 
 <br /><br />
+
